@@ -42,9 +42,24 @@ distribuire gratuitamente chiavette USB con i più famosi film per bambini e rag
 
 una raccolta curata anche per ragazzi e giovani adulti per aiutare a crescere.
 
-### Pedonalizzazione via Cibrario 
+### Compagnia di passeggini sportivi
 
-questa è un po' strana ma trovo via Cibrario nettamente meglio di via Garibaldi. Una pedonalizzazione alla nord Europa con il tram che passa al centro insieme ai pedoni, tutto verde con prato. ci sono negozietti e forni molto migliori di quelli di via Garibaldi
+Nei nordics il passeggino è uno strumento più versatile, usato anche per andare a correre con il bebè.
+Una piccola compagnia senza sede che realizzi passeggini solidi con diversi modelli di ruote (urbano, misto, off road) con caratteristiche diverse e funzionalità pop on ad incastro per un facile cambio in base alla necesità. Aprendo sul mercato nordico, perfezionando lì e poi provando espansione nel resto d'europa.
+
+### Dispositivo portatile simil-gatcha
+
+un dispositivo dalla forma accattivante, simil-gatcha (tondeggiante, piccolo) con schermo circolare e funzionalità basiche tra cui:
+- passaggio traposrto pubblico
+- inquinamento dell'aria
+- meteo
+- orologio
+
+### Bottone per geo-tagging
+
+caso d'uso: faccio foto in giro, che voglio geolocalizzare, senza avere attiva sulla fotocamera una funzione adatta.
+il bottone sarebbe magari magnetico, così che sia attaccabile al telefono, alla macchina o ad altre componenti.
+sarebbe un semplice bottone collegato con bluetooth al telefono, con uno script che alla pressione salva la geolocalizzazione (in un formato comodo per il fotografo) così che poi possa copiarla nei metadata delle foto.
 
 ## Inerenti alla mobilità 
 
@@ -60,3 +75,6 @@ siccome il clacson è un arma abusata dagli automobilisti incivili, renderei sim
 
 a Torino il secondo problema dei pullman, dopo le auto, è l'eccessivo numero di fermate che lo fa stare sempre fermi. andrebbero diminuite
 
+### Pedonalizzazione via Cibrario 
+
+questa è un po' strana ma trovo via Cibrario nettamente meglio di via Garibaldi. Una pedonalizzazione alla nord Europa con il tram che passa al centro insieme ai pedoni, tutto verde con prato. ci sono negozietti e forni molto migliori di quelli di via Garibaldi
