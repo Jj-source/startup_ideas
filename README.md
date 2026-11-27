@@ -61,6 +61,10 @@ caso d'uso: faccio foto in giro, che voglio geolocalizzare, senza avere attiva s
 il bottone sarebbe magari magnetico, così che sia attaccabile al telefono, alla macchina o ad altre componenti.
 sarebbe un semplice bottone collegato con bluetooth al telefono, con uno script che alla pressione salva la geolocalizzazione (in un formato comodo per il fotografo) così che poi possa copiarla nei metadata delle foto.
 
+### E' libera la fit active?
+
+Servizio a pagamento per cui per 1$ a messaggio scendo dall'ufficio a vedere quanto è piena la fitactive e riferisco agli abbonati interessati
+
 ## Inerenti alla mobilità 
 
 ### External accounting and tracking for gtt
